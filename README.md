@@ -5,6 +5,7 @@ Static website for **The Orange Case**, served by GitHub Pages (target domain: o
 Plain HTML and CSS, no build step:
 
 - `index.html`: the one-page site
+- `top-out/index.html`: the Top Out climbing night page at `/top-out/`, deliberately not linked from the home page (still indexable); uses absolute `/assets/...` paths
 - `404.html`: not-found page, uses absolute `/assets/...` paths because GitHub Pages serves it for any path
 - `assets/style.css`: styles, with light and dark themes
 - `assets/logo.png`, `assets/favicon.svg`: brand assets (`logo.png` is the original and the fallback image)
