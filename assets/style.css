@@ -147,4 +147,3 @@ section h2 .hl { color: var(--orange-text); }
 .contact h2 { text-align: left; }
 .cta.left { justify-content: flex-start; }
 section .note.left { text-align: left; }
-.cards.two { grid-template-columns: repeat(auto-fit, minmax(min(100%, 380px), 1fr)); }
