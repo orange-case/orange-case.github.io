@@ -129,3 +129,22 @@ section .note { color: var(--muted); font-size: 15px; margin: 24px auto 0; text-
 
 footer { padding: 24px 0 32px; border-top: 1px solid var(--line); color: var(--muted); font-size: 14px; }
 footer .wrap { max-width: 1080px; display: flex; flex-wrap: wrap; gap: 12px; justify-content: space-between; }
+
+/* Top Out sub page (/top-out/) */
+section h2 .hl { color: var(--orange-text); }
+.prose p { margin: 0 0 14px; }
+.prose p:last-child { margin-bottom: 0; }
+.prose.dashed { margin-top: 20px; padding: 20px 24px; border: 2px dashed var(--orange); border-radius: 14px; }
+.facts { margin: 24px 0 0; display: grid; gap: 16px; grid-template-columns: repeat(auto-fit, minmax(min(100%, 240px), 1fr)); }
+.facts > div { padding: 16px 20px; border: 1px solid var(--line); border-radius: 14px; background: color-mix(in srgb, var(--bg) 85%, #fff); }
+.facts .span2 { grid-column: span 2; }
+@media (max-width: 560px) { .facts .span2 { grid-column: auto; } }
+.facts dt { color: var(--orange-text); font-size: 13px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; }
+.facts dd { margin: 4px 0 0; color: var(--muted); font-size: 15px; }
+.facts strong { display: block; color: var(--ink); font-size: 18px; }
+.cards .pill { display: inline-block; margin-top: 12px; padding: 2px 10px; border: 1px dashed var(--orange); border-radius: 999px; color: var(--orange-text); font-size: 13px; font-weight: 600; }
+.contact { display: grid; gap: 32px; grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr)); align-items: center; }
+.contact h2 { text-align: left; }
+.cta.left { justify-content: flex-start; }
+section .note.left { text-align: left; }
+.cards.two { grid-template-columns: repeat(auto-fit, minmax(min(100%, 380px), 1fr)); }
